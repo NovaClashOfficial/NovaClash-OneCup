@@ -19,7 +19,7 @@ import {
 } from "https://www.gstatic.com/firebasejs/12.0.0/firebase-firestore.js";
 
 const ADMIN_UID = "LiiN7uuuEifMcyIqesVq7PNpBXk2";
-const MAX_PLAYERS = 32;
+const MAX_PLAYERS = 24;
 
 const loginSection = document.getElementById("loginSection");
 const dashboardSection = document.getElementById("dashboardSection");
