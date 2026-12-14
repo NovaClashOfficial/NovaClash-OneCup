@@ -363,7 +363,7 @@ async function changeStatus(playerId, newStatus) {
     if (approved >= MAX_PLAYERS) {
       showMessage(
         dashboardMessage,
-        "Ya se alcanzó el límite de 32 participantes aprobados.",
+        "Ya se alcanzó el límite de 24 participantes aprobados.",
         "error"
       );
       return;
