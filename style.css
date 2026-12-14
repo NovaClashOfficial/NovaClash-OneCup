@@ -1,4 +1,3 @@
-
 :root {
   --bg: #100b1c;
   --bg-light: #191128;
@@ -1611,3 +1610,61 @@ a {
   color: #ffd36a;
   font-weight: 700;
 }
+/* =========================================
+   TORNEO OFICIAL 24 JUGADORES / 4 GRUPOS
+========================================= */
+#officialTournamentPublic{max-width:1200px;margin:35px auto 0}
+.tournament-empty{padding:28px;text-align:center;color:#b8a9cc;background:rgba(135,70,255,.06);border:1px dashed rgba(180,130,255,.35);border-radius:10px}
+.public-groups{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+.public-group,.t-admin-group{min-width:0;padding:22px;background:rgba(135,70,255,.055);border:1px solid rgba(166,105,255,.28);border-radius:12px}
+.public-group h3,.t-admin-group h3,.bracket-column h3,.t-admin-round h3{font-family:'Orbitron',sans-serif;color:#d5b5ff;margin:0 0 15px;font-size:16px}
+.public-group table{width:100%;border-collapse:collapse;text-align:left}
+.public-group th,.public-group td{padding:10px 8px;border-bottom:1px solid rgba(255,255,255,.08)}
+.public-group th{font:11px 'Orbitron',sans-serif;color:#bda0e8}
+.public-group td{font-size:16px;color:#eee}
+.public-group td:last-child{color:#ffd16a;font-weight:700}
+.bracket-heading{text-align:center;margin:75px 0 25px}
+.public-bracket-scroll{overflow-x:auto;padding:5px 0 25px}
+.public-bracket{display:flex;align-items:stretch;gap:26px;min-width:max-content;padding:15px 5px}
+.bracket-column{width:225px;display:flex;flex-direction:column;justify-content:space-around;gap:18px;position:relative}
+.bracket-column:not(:last-child)::after{content:"";position:absolute;right:-15px;top:50%;height:2px;width:15px;background:linear-gradient(90deg,#9b5cff,#f2c45c);box-shadow:0 0 9px rgba(190,130,255,.5)}
+.bracket-match{padding:12px;background:rgba(22,15,37,.92);border:1px solid rgba(160,100,255,.3);border-radius:8px;box-shadow:0 5px 18px rgba(0,0,0,.18)}
+.bracket-match>small{display:block;margin-bottom:8px;color:#ad8bd8;font:10px 'Orbitron',sans-serif}
+.bracket-player{padding:8px 9px;margin-top:5px;border-radius:4px;background:rgba(255,255,255,.045);color:#b9b1c4;font-size:14px;min-height:34px;display:flex;align-items:center}
+.bracket-player.is-winner{color:#ffe08a;background:rgba(255,190,65,.12);border:1px solid rgba(255,190,65,.38);font-weight:700}
+.champion-card{min-height:130px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:15px;text-align:center;color:#ffd16a;background:rgba(255,190,65,.07);border:1px solid rgba(255,190,65,.45);border-radius:12px;padding:18px;font-size:35px}
+.champion-card strong{font:14px 'Orbitron',sans-serif;overflow-wrap:anywhere}
+/* Admin tournament controls */
+.official-admin{margin:55px 0;padding:28px;background:rgba(12,8,22,.65);border:1px solid rgba(166,105,255,.28);border-radius:14px}
+.official-admin>h2{font:600 18px 'Orbitron',sans-serif;margin:35px 0 16px;color:#eee}
+.official-admin>p{color:#b9aec9}
+.t-admin-note{padding:15px 18px;margin:20px 0;color:#d9c9ef;background:rgba(150,90,255,.08);border-left:3px solid #b88aff;border-radius:5px;line-height:1.5}
+.admin-groups,.admin-qualifiers{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.t-admin-group small{color:#ffd16a;font:11px 'Rajdhani',sans-serif}
+.t-admin-player-list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;margin-bottom:20px}
+.t-admin-player-list label,.t-admin-group>label{display:flex;flex-direction:column;gap:5px;color:#cfc2df;font-size:13px}
+.t-admin-group select,.t-admin-bracket-match select{width:100%;padding:9px;color:#f4edff;background:#171020;border:1px solid rgba(175,110,255,.35);border-radius:5px}
+.t-admin-group h4{margin:15px 0 9px;color:#ffd16a;font:12px 'Orbitron',sans-serif}
+.t-admin-matches{display:grid;gap:7px}
+.t-match{display:grid;grid-template-columns:1fr minmax(130px,45%);align-items:center;gap:8px;color:#cfc2df;font-size:13px}
+.t-match b{color:#ffd16a;font-size:10px;margin:0 4px}
+.t-admin-standings{margin-top:18px;padding-top:12px;border-top:1px solid rgba(255,255,255,.08)}
+.t-admin-standings p{display:flex;justify-content:space-between;gap:8px;margin:6px 0;color:#cfc2df;font-size:13px}
+.t-admin-standings b{color:#ffd16a}
+.t-admin-standings small{color:#8f849f}
+.admin-qualifiers .t-admin-group>label{margin:10px 0}
+.admin-bracket{display:flex;gap:14px;overflow-x:auto;padding:10px 0 20px;align-items:stretch}
+.t-admin-round{min-width:205px;max-width:235px;flex:1}
+.t-admin-bracket-match{padding:12px;margin-bottom:12px;background:rgba(135,70,255,.06);border:1px solid rgba(166,105,255,.25);border-radius:8px}
+.t-admin-bracket-match strong{display:block;color:#c49aff;font:11px 'Orbitron',sans-serif;margin-bottom:8px}
+.t-admin-bracket-match span{display:block;color:#cfc2df;font-size:12px;margin-bottom:8px;overflow-wrap:anywhere}
+.t-admin-bracket-match span b{color:#ffd16a;margin:0 4px}
+.t-admin-bracket-match select:disabled{opacity:.45}
+.champion-admin{padding:15px;background:rgba(255,190,65,.07);border:1px solid rgba(255,190,65,.35);border-radius:9px}
+.champion-admin strong{color:#ffd16a;font:15px 'Orbitron',sans-serif;overflow-wrap:anywhere}
+.save-tournament-button{margin-top:20px;padding:15px 22px;color:#170e25;background:linear-gradient(110deg,#c49aff,#ffd16a);border:0;border-radius:6px;font:700 12px 'Orbitron',sans-serif;cursor:pointer}
+.save-tournament-button:hover{filter:brightness(1.1);transform:translateY(-1px)}
+@media(max-width:700px){.public-groups,.admin-groups,.admin-qualifiers{grid-template-columns:1fr}.official-admin{padding:16px}.t-admin-player-list{grid-template-columns:1fr}.t-match{grid-template-columns:1fr}.public-bracket{gap:18px}.bracket-column{width:195px}}
+.t-assignment-panel{grid-column:1/-1}
+.t-group-roster{display:flex;flex-wrap:wrap;gap:7px;margin:10px 0 18px}
+.t-group-roster span{padding:6px 9px;color:#e7d8fa;background:rgba(155,92,255,.12);border:1px solid rgba(175,110,255,.25);border-radius:5px;font-size:13px}
