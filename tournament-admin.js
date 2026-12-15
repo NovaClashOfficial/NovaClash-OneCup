@@ -74,10 +74,9 @@ if (tournamentRoot) {
     if(approvedPlayers.length!==24||counts.some(n=>n!==6)){say('Para publicar la fase de grupos necesitás 24 aprobados y 6 jugadores en cada grupo.',true);return;}
     const duplicateGroups=groupNames.some(g=>new Set((state.qualifiers[g]||[]).filter(Boolean)).size!==(state.qualifiers[g]||[]).filter(Boolean).length);
     if(duplicateGroups){say('Hay jugadores repetidos en los clasificados.',true);return;}
-    if(groupNames.some(g=>(state.qualifiers[g]||[]).filter(Boolean).length!==4)){say('Elegí exactamente 4 clasificados en cada grupo para completar los 16 lugares de octavos.',true);return;}
     try{const groupPlayers=Object.fromEntries(groupNames.map(g=>[g,approvedPlayers.filter(p=>state.groupAssignments[p.id]===g).map(p=>p.id)]));
     const playersCache=approvedPlayers.map(p=>({id:p.id,nickname:p.nickname||"Sin nickname"}));
-    await setDoc(docRef,{...state,groupPlayers,playersCache,updatedAt:serverTimestamp(),updatedBy:auth.currentUser.uid},{merge:true});say('Torneo guardado. La página pública se actualizará automáticamente.');}catch(e){console.error(e);say('No se pudo guardar. Revisá las reglas de Firestore.',true);}
+    await setDoc(docRef,{...state,groupPlayers,playersCache,updatedAt:serverTimestamp(),updatedBy:auth.currentUser.uid},{merge:true});say('Actualización publicada. La fase de grupos y los resultados guardados ya están visibles.');}catch(e){console.error(e);say('No se pudo guardar. Revisá las reglas de Firestore.',true);}
   });
   onAuthStateChanged(auth,async user=>{
     if(!user||user.uid!==ADMIN_UID){tournamentRoot.hidden=true;return;}
